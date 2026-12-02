@@ -1,0 +1,37 @@
+{
+  "name": "gourav-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "preview": "node scripts/serve.mjs",
+    "qa": "node scripts/qa.mjs",
+    "lighthouse": "node scripts/lighthouse.mjs"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "@next/mdx": "latest",
+    "@mdx-js/loader": "latest",
+    "@mdx-js/react": "latest",
+    "@fontsource/gelasio": "latest",
+    "@fontsource/noto-sans": "latest",
+    "@fontsource/jetbrains-mono": "latest"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/mdx": "latest",
+    "tailwindcss": "latest",
+    "@tailwindcss/postcss": "latest",
+    "postcss": "latest",
+    "playwright": "latest",
+    "@axe-core/playwright": "latest",
+    "lighthouse": "latest"
+  }
+}

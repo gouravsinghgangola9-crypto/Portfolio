@@ -1,0 +1,27 @@
+## The problem
+
+Industrial testing needs to identify both the cylinder under test and reusable test resources. The resulting order must pass through lab execution and approval before its certificate is produced.
+
+## My role
+
+For CellTex, I designed a dual QR-code system and built the backend test-order workflow from scan through COA generation. The resume describes a system scaled to millions of active codes; no scan-throughput benchmark is claimed.
+
+<FlowDiagram kind="qr" />
+
+## Key decisions and trade-offs
+
+### Give codes the right lifecycle
+
+Test-cylinder codes are single-use. Test-resource codes are reusable. Modeling those as different lifecycles reflects how the physical items participate in testing.
+
+### Carry identity through the workflow
+
+Scanning auto-populates order data. The order then proceeds through lab execution, approval, and automatic COA certificate generation.
+
+### Describe the workflow without exposing the product
+
+This case study shares a design-level flow. Employer source code, real product screenshots, internal URLs, and client details are omitted.
+
+## What I’d improve next
+
+**TODO:** Confirm the trade-offs considered for code generation, lifecycle enforcement, and certificate verification, plus my next improvement. The supplied resume establishes the workflow, not those implementation details.

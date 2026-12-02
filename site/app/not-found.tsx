@@ -1,0 +1,1 @@
+export default function NotFound() { return <main id="main-content" className="shell not-found"><p className="eyebrow accent">404 / Page not found</p><h1>No page at this address.</h1><p>The work is still here. Let’s get you back to it.</p><a className="button primary" href="/">Back to the portfolio <span aria-hidden="true">↗</span></a></main>; }

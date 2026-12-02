@@ -1,0 +1,31 @@
+## The problem
+
+A login is only the start of a session. Tokens need expiry, controlled renewal, revocation, and protections around the requests they authorize.
+
+## My role
+
+I implemented authentication and request-security features for Equipsee’s backend, including JWT renewal, Redis-backed token rotation, and rate limiting.
+
+<FlowDiagram kind="auth" />
+
+## Key decisions and trade-offs
+
+### Give access and refresh different lifetimes
+
+Access tokens last 15 minutes; refresh tokens last two days. Redis tracks refresh-token identifiers and their active or retired state. Rotation issues a new identifier, while reuse detection revokes the token family. A user’s token version supports invalidation after account changes.
+
+### Layer controls around sign-in
+
+The flow includes RSA-encrypted password transport, credential verification, and Cloudflare Turnstile. RSA here is an application-layer mechanism; HTTPS remains necessary for transport security.
+
+### Bound repeated attempts
+
+Redis Lua scripts provide IP rate limiting, with an initial two-minute block and escalation to 15 minutes after five violations in 24 hours. Five failed login attempts within a 15-minute window cause a five-minute login block.
+
+### Constrain requests after authentication
+
+Organisation scoping, role-based permissions, Mongo query sanitization, and query bounds constrain what an authenticated request can access or ask the database to do. These are individual controls, not a claim that the system has no security gaps.
+
+## What I’d improve next
+
+**TODO:** Add my own next improvement and the specific threat or operational behavior it addresses.

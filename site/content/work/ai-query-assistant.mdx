@@ -1,0 +1,31 @@
+## The problem
+
+A user’s question can combine several filters and relationships. “Inventories at Site 1 / Sub-site 5 expiring in 5 days” needs location resolution, date interpretation, and an appropriate module query.
+
+## My role
+
+I built Gemini-powered orchestration that resolves multilingual questions into chained, filtered application service calls. The first version returned chatbot answers; the second applies resolved filters in the UI for precise, module-level results.
+
+<FlowDiagram kind="ai" />
+
+## Key decisions and trade-offs
+
+### Give the model a constrained output
+
+A structured filter specification is safer than allowing the model to author executable database pipelines. Application services retain control over data access and query construction.
+
+### Resolve relationships before querying
+
+Action functions resolve the context needed by later calls. That makes the question a sequence of explicit operations rather than one opaque database instruction.
+
+### Show the resolved filters
+
+Applying filters to the module UI connects the interpretation to results that the user can inspect. Usage quotas bound access to the Gemini integration.
+
+### Acknowledge the older path
+
+The project review also identifies an older AI Agent that executes generated MongoDB aggregation pipelines without a stage/field allowlist. That is a separate risk; it should not be described as having the structured assistant’s constraints. Conversation-history code being present also does not mean the feature is enabled.
+
+## What I’d improve next
+
+Validate and constrain the older aggregation path, as identified in the project review. **TODO:** Confirm my preferred scope and acceptance criteria for that improvement before presenting it as a committed roadmap item.

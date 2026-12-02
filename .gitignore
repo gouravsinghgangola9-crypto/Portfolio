@@ -1,0 +1,16 @@
+.agents/
+.aws/
+.codex/
+.DS_Store
+
+# Local dependencies, generated builds, and verification artifacts.
+node_modules/
+.next/
+out/
+qa/
+.sites-runtime/
+*.tsbuildinfo
+
+# Keep local environment files out of version control.
+.env*
+!.env.example

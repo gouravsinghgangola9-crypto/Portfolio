@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2040" viewBox="0 0 1440 2040">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#60675D" stroke-width="1.5"/></marker></defs>
+<rect x="0" y="0" width="1440" height="2040" fill="#F7F5EF" rx="0"/>
+<text x="76" y="52" font-family="Noto Sans" font-size="16" font-weight="500" fill="#252D28">Gourav Singh Gangola</text>
+<text x="76" y="74" font-family="JetBrains Mono" font-size="9" font-weight="400" fill="#60675D" letter-spacing="1.25">FULL-STACK DEVELOPER</text>
+<text x="943" y="56" font-family="Noto Sans" font-size="13" font-weight="400" fill="#252D28">Work</text>
+<text x="1020" y="56" font-family="Noto Sans" font-size="13" font-weight="400" fill="#60675D">About</text>
+<text x="1101" y="56" font-family="Noto Sans" font-size="13" font-weight="400" fill="#60675D">Contact</text>
+<text x="1212" y="56" font-family="Noto Sans" font-size="13" font-weight="400" fill="#252D28">Resume ↗</text>
+<circle cx="1353" cy="52" r="7" fill="#252D28"/>
+<path d="M76 104 L1364 104" fill="none" stroke="#D6D8CD" stroke-width="1"/>
+<text x="76" y="166" font-family="JetBrains Mono" font-size="11" font-weight="400" fill="#9C472E" letter-spacing="1.25">NODE.JS / REACT / TYPESCRIPT</text>
+<text x="72" y="267" font-family="Gelasio" font-size="72" font-weight="400" fill="#252D28">Full-stack thinking.</text>
+<text x="72" y="353" font-family="Gelasio" font-size="76" font-weight="400" fill="#9C472E" font-style="italic">Backend depth.</text>
+<text x="76" y="409" font-family="Noto Sans" font-size="18" font-weight="400" fill="#252D28">I’m Gourav. I build real-time, multi-tenant backends</text>
+<text x="76" y="438" font-family="Noto Sans" font-size="18" font-weight="400" fill="#252D28">with Node.js, and interfaces with React.</text>
+<text x="76" y="489" font-family="JetBrains Mono" font-size="10" font-weight="400" fill="#60675D" letter-spacing="1.25">YAMUNANAGAR, HARYANA, INDIA</text>
+<rect x="76" y="525" width="172" height="46" fill="#252D28" rx="0" stroke="#252D28"/>
+<text x="94" y="554" font-family="Noto Sans" font-size="13" font-weight="400" fill="#F7F5EF">Explore the work  ↓</text>
+<rect x="260" y="525" width="148" height="46" fill="none" rx="0" stroke="#252D28"/>
+<text x="278" y="554" font-family="Noto Sans" font-size="13" font-weight="400" fill="#252D28">Get in touch  ↗</text>
+<text x="76" y="607" font-family="Noto Sans" font-size="12" font-weight="400" fill="#60675D">Currently: Backend Developer at eSoftware Solutions</text>
+<rect x="871" y="180" width="493" height="359" fill="#ECEEE5" rx="0"/>
+<text x="896" y="210" font-family="JetBrains Mono" font-size="10" font-weight="400" fill="#60675D" letter-spacing="1.25">A READING, END TO END</text>
+<text x="896" y="234" font-family="JetBrains Mono" font-size="8" font-weight="400" fill="#60675D" letter-spacing="1.25">EQUIPSEE / SYSTEM OVERVIEW</text>
+<rect x="896" y="261" width="130" height="62" fill="#F7F5EF" rx="2" stroke="#ADB3A5"/>
+<text x="910" y="286" font-family="Noto Sans" font-size="13" font-weight="500" fill="#252D28">Device</text>
+<text x="910" y="305" font-family="JetBrains Mono" font-size="10" font-weight="400" fill="#60675D">MQTT v5</text>
+<rect x="1058" y="261" width="145" height="62" fill="#F7F5EF" rx="2" stroke="#9C472E"/>
+<text x="1072" y="286" font-family="Noto Sans" font-size="13" font-weight="500" fill="#9C472E">Alert engine</text>
+<text x="1072" y="305" font-family="JetBrains Mono" font-size="10" font-weight="400" fill="#60675D">rules + cooldown</text>
+<path d="M1026 292 L1058 292" fill="none" stroke="#60675D" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M1203 292 L1286 292 L1286 353" fill="none" stroke="#60675D" stroke-width="1" marker-end="url(#arrow)"/>
+<rect x="1203" y="357" width="137" height="62" fill="#F7F5EF" rx="2" stroke="#ADB3A5"/>
+<text x="1217" y="382" font-family="Noto Sans" font-size="13" font-weight="500" fill="#252D28">Live view</text>
+<text x="1217" y="401" font-family="JetBrains Mono" font-size="10" font-weight="400" fill="#60675D">Socket.IO / SSE</text>
+<rect x="1001" y="357" width="143" height="62" fill="#F7F5EF" rx="2" stroke="#ADB3A5"/>
+<text x="1015" y="382" font-family="Noto Sans" font-size="13" font-weight="500" fill="#252D28">History</text>
+<text x="1015" y="401" font-family="JetBrains Mono" font-size="10" font-weight="400" fill="#60675D">MongoDB</text>
+<path d="M1130 323 L1130 340 L1072 340 L1072 353" fill="none" stroke="#60675D" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="1220" y="337" font-family="JetBrains Mono" font-size="8" font-weight="400" fill="#60675D" letter-spacing="1.25">JWT / ORG</text>
+<circle cx="916" cy="465" r="3" fill="#596D46"/>
+<text x="929" y="469" font-family="JetBrains Mono" font-size="8" font-weight="400" fill="#60675D" letter-spacing="1.25">NORMAL</text>
+<circle cx="1023" cy="465" r="3" fill="#8B641F"/>
+<text x="1036" y="469" font-family="JetBrains Mono" font-size="8" font-weight="400" fill="#60675D" letter-spacing="1.25">WARNING</text>
+<circle cx="1140" cy="465" r="3" fill="#9C472E"/>
+<text x="1153" y="469" font-family="JetBrains Mono" font-size="8" font-weight="400" fill="#60675D" letter-spacing="1.25">CRITICAL</text>
+<circle cx="1262" cy="465" r="3" fill="#60675D"/>
+<text x="1275" y="469" font-family="JetBrains Mono" font-size="8" font-weight="400" fill="#60675D" letter-spacing="1.25">OFFLINE</text>
+<path d="M896 490 L1339 490" fill="none" stroke="#D6D8CD" stroke-width="1"/>
+<text x="896" y="514" font-family="Noto Sans" font-size="11" font-weight="400" fill="#60675D">One path. Live updates and historical context.</text>
+<path d="M76 654 L1364 654" fill="none" stroke="#D6D8CD" stroke-width="1"/>
+<text x="76" y="688" font-family="JetBrains Mono" font-size="11" font-weight="400" fill="#60675D" letter-spacing="1.25">FOCUS</text>
+<text x="222" y="689" font-family="Noto Sans" font-size="13" font-weight="400" fill="#252D28">Real-time systems</text>
+<text x="526" y="689" font-family="Noto Sans" font-size="13" font-weight="400" fill="#252D28">Multi-tenant architecture</text>
+<text x="935" y="689" font-family="Noto Sans" font-size="13" font-weight="400" fill="#252D28">APIs, data &amp; delivery</text>
+<path d="M76 718 L1364 718" fill="none" stroke="#D6D8CD" stroke-width="1"/>
+<text x="76" y="779" font-family="JetBrains Mono" font-size="11" font-weight="400" fill="#9C472E" letter-spacing="1.25">01 / SELECTED WORK</text>
+<text x="76" y="836" font-family="Gelasio" font-size="38" font-weight="400" fill="#252D28">The decisions behind the systems.</text>
+<text x="76" y="869" font-family="Noto Sans" font-size="12" font-weight="400" fill="#60675D">Work projects are described at design level; code is proprietary.</text>
+<path d="M76 903 L1364 903" fill="none" stroke="#D6D8CD" stroke-width="1"/>
+<text x="76" y="943" font-family="JetBrains Mono" font-size="11" font-weight="400" fill="#9C472E" letter-spacing="1.25">01</text>
+<text x="166" y="941" font-family="JetBrains Mono" font-size="10" font-weight="400" fill="#60675D" letter-spacing="1.25">EQUIPSEE / LEAD CASE STUDY</text>
+<text x="165" y="986" font-family="Gelasio" font-size="32" font-weight="400" fill="#252D28">From device reading to live view.</text>
+<text x="166" y="1021" font-family="Noto Sans" font-size="14" font-weight="400" fill="#60675D">An IoT telemetry pipeline with threshold alerts, tenant-scoped</text>
+<text x="166" y="1045" font-family="Noto Sans" font-size="14" font-weight="400" fill="#60675D">live updates, and historical data.</text>
+<text x="166" y="1097" font-family="JetBrains Mono" font-size="9" font-weight="400" fill="#60675D" letter-spacing="1.25">MQTT v5   ·   NESTJS   ·   SOCKET.IO   ·   MONGODB</text>
+<text x="166" y="1142" font-family="Noto Sans" font-size="13" font-weight="400" fill="#9C472E">Read the architecture  ↗</text>
+<rect x="971" y="928" width="393" height="213" fill="#ECEEE5" rx="0"/>
+<rect x="991" y="991" width="100" height="55" fill="#F7F5EF" rx="2" stroke="#ADB3A5"/>
+<text x="1002" y="1012" font-family="Noto Sans" font-size="12" font-weight="400" fill="#252D28">Ingest</text>
+<text x="1002" y="1032" font-family="JetBrains Mono" font-size="8" font-weight="400" fill="#60675D" letter-spacing="1.25">MQTT</text>
+<rect x="1117" y="991" width="100" height="55" fill="#F7F5EF" rx="2" stroke="#ADB3A5"/>
+<text x="1128" y="1012" font-family="Noto Sans" font-size="12" font-weight="400" fill="#252D28">Evaluate</text>
+<text x="1128" y="1032" font-family="JetBrains Mono" font-size="8" font-weight="400" fill="#60675D" letter-spacing="1.25">rules</text>
+<rect x="1243" y="991" width="100" height="55" fill="#F7F5EF" rx="2" stroke="#ADB3A5"/>
+<text x="1254" y="1012" font-family="Noto Sans" font-size="12" font-weight="400" fill="#252D28">Deliver</text>
+<text x="1254" y="1032" font-family="JetBrains Mono" font-size="8" font-weight="400" fill="#60675D" letter-spacing="1.25">live</text>
+<path d="M1091 1018 L1117 1018" fill="none" stroke="#60675D" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M1217 1018 L1243 1018" fill="none" stroke="#60675D" stroke-width="1" marker-end="url(#arrow)"/>
+<text x="991" y="956" font-family="JetBrains Mono" font-size="9" font-weight="400" fill="#60675D" letter-spacing="1.25">MESSAGE PATH</text>
+<text x="991" y="1119" font-family="Noto Sans" font-size="11" font-weight="400" fill="#60675D">Ingest → evaluate → deliver → store</text>
+<path d="M76 1178 L1364 1178" fill="none" stroke="#D6D8CD" stroke-width="1"/>
+<text x="76" y="1221" font-family="JetBrains Mono" font-size="11" font-weight="400" fill="#9C472E" letter-spacing="1.25">02</text>
+<text x="166" y="1221" font-family="JetBrains Mono" font-size="9" font-weight="400" fill="#60675D" letter-spacing="1.25">SYNCTUBE / PERSONAL PROJECT</text>
+<text x="166" y="1258" font-family="Gelasio" font-size="27" font-weight="400" fill="#252D28">Playback, in sync.</text>
+<text x="166" y="1287" font-family="Noto Sans" font-size="12" font-weight="400" fill="#60675D">Node server + Chromium extension</text>
+<text x="1160" y="1259" font-family="Noto Sans" font-size="12" font-weight="400" fill="#60675D">Details to confirm</text>
+<path d="M76 1315 L1364 1315" fill="none" stroke="#D6D8CD" stroke-width="1"/>
+<text x="76" y="1349" font-family="JetBrains Mono" font-size="11" font-weight="400" fill="#9C472E" letter-spacing="1.25">03</text>
+<text x="166" y="1349" font-family="JetBrains Mono" font-size="9" font-weight="400" fill="#60675D" letter-spacing="1.25">EQUIPSEE / DATA</text>
+<text x="166" y="1386" font-family="Gelasio" font-size="27" font-weight="400" fill="#252D28">Caching without stale assumptions.</text>
+<text x="166" y="1415" font-family="Noto Sans" font-size="12" font-weight="400" fill="#60675D">Redis · cache-aside · versioned invalidation</text>
+<text x="1160" y="1387" font-family="Noto Sans" font-size="12" font-weight="400" fill="#9C472E">Read case study  ↗</text>
+<path d="M76 1443 L1364 1443" fill="none" stroke="#D6D8CD" stroke-width="1"/>
+<text x="76" y="1477" font-family="JetBrains Mono" font-size="11" font-weight="400" fill="#9C472E" letter-spacing="1.25">04</text>
+<text x="166" y="1477" font-family="JetBrains Mono" font-size="9" font-weight="400" fill="#60675D" letter-spacing="1.25">EQUIPSEE / SECURITY</text>
+<text x="166" y="1514" font-family="Gelasio" font-size="27" font-weight="400" fill="#252D28">A session is a lifecycle.</text>
+<text x="166" y="1543" font-family="Noto Sans" font-size="12" font-weight="400" fill="#60675D">JWT · refresh rotation · Redis · rate limiting</text>
+<text x="1160" y="1515" font-family="Noto Sans" font-size="12" font-weight="400" fill="#9C472E">Read case study  ↗</text>
+<path d="M76 1571 L1364 1571" fill="none" stroke="#D6D8CD" stroke-width="1"/>
+<text x="166" y="1624" font-family="Noto Sans" font-size="13" font-weight="400" fill="#9C472E">Explore all case studies  ↗</text>
+<text x="76" y="1714" font-family="JetBrains Mono" font-size="11" font-weight="400" fill="#9C472E" letter-spacing="1.25">02 / ABOUT</text>
+<text x="76" y="1770" font-family="Gelasio" font-size="40" font-weight="400" fill="#252D28">End to end,</text>
+<text x="76" y="1818" font-family="Gelasio" font-size="40" font-weight="400" fill="#9C472E" font-style="italic">with intent.</text>
+<text x="625" y="1732" font-family="Noto Sans" font-size="16" font-weight="400" fill="#252D28">Backend Developer · eSoftware Solutions</text>
+<text x="625" y="1761" font-family="Noto Sans" font-size="16" font-weight="400" fill="#252D28">May 2025 — Present</text>
+<text x="625" y="1818" font-family="Noto Sans" font-size="15" font-weight="400" fill="#60675D">From data models and APIs to AWS infrastructure,</text>
+<text x="625" y="1845" font-family="Noto Sans" font-size="15" font-weight="400" fill="#60675D">I own backend modules through production delivery.</text>
+<text x="625" y="1872" font-family="Noto Sans" font-size="15" font-weight="400" fill="#60675D">React brings the interface into the same picture.</text>
+<path d="M76 1944 L1364 1944" fill="none" stroke="#D6D8CD" stroke-width="1"/>
+<text x="76" y="1985" font-family="Gelasio" font-size="22" font-weight="400" fill="#252D28">Let’s talk about what you’re building.</text>
+<text x="861" y="1985" font-family="Noto Sans" font-size="13" font-weight="400" fill="#9C472E">Email ↗</text>
+<text x="980" y="1985" font-family="Noto Sans" font-size="13" font-weight="400" fill="#252D28">LinkedIn ↗</text>
+<text x="1130" y="1985" font-family="Noto Sans" font-size="13" font-weight="400" fill="#252D28">Resume ↗</text>
+<text x="1270" y="1985" font-family="JetBrains Mono" font-size="9" font-weight="400" fill="#60675D" letter-spacing="1.25">GSG / 2026</text>
+</svg>

@@ -1,0 +1,31 @@
+## The problem
+
+Frequently read list endpoints should not query MongoDB on every request. In a multi-tenant system, caching also needs correct organisation boundaries and a way to invalidate data after writes.
+
+## My role
+
+I implemented the Redis cache layer used across 17 modules, including inventory, locations, events, invoices, and documents.
+
+<FlowDiagram kind="cache" />
+
+## Key decisions and trade-offs
+
+### Scope before caching
+
+Keys include the authorised organisation context and an MD5 hash of canonicalized query parameters. The hash makes a deterministic key; it is not a security boundary.
+
+### Coalesce concurrent misses
+
+An in-flight request map lets concurrent misses for the same key share one database query. This protection is local to the application instance, rather than a distributed lock.
+
+### Check the version before storing
+
+Reads fetch the cached entry and module version together. Writes bump version counters and invalidate matching entries. A miss checks for concurrent invalidation before storing its result, reducing the risk of restoring stale data after a write.
+
+### Spread expiry and fall back
+
+TTL jitter of ±10% spreads expiration times. If the cache is unavailable, reads fall back to MongoDB. The database must still support that fallback load.
+
+## What I’d improve next
+
+**TODO:** Add my confirmed next improvement and the workload evidence that motivates it. The current case study does not claim measured latency savings or throughput gains.

@@ -1,0 +1,31 @@
+## The problem
+
+Video compression is too slow and resource-intensive to make part of a normal request/response cycle. Upload, processing status, retries, storage, and delivery need separate responsibilities.
+
+## My role
+
+I built the backend media pipeline using S3 uploads, Redis/BullMQ jobs, FFmpeg compression, and CloudFront delivery.
+
+<FlowDiagram kind="video" />
+
+## Key decisions and trade-offs
+
+### Treat upload paths explicitly
+
+The resume describes pre-signed and multipart uploads. The reviewed ticket-video flow uploads through the API to S3 before enqueueing processing. These are distinct supported paths; the diagram summarizes storage and processing rather than claiming every upload bypasses the API.
+
+### Run heavy work outside HTTP
+
+A separate NestJS worker runs without HTTP, WebSockets, or cron jobs. It streams the original from S3 to disk, compresses it with FFmpeg, creates a thumbnail, and uploads the outputs. Streaming avoids loading an entire large file into memory.
+
+### Track the job lifecycle
+
+BullMQ retries compression up to three attempts. Job and attachment records track processing and terminal status, so the UI does not have to equate “uploaded” with “ready.” The reviewed compression processor has concurrency set to one.
+
+### Version delivery objects
+
+CloudFront uses OAC for origin access and versioned cache keys for updated media. Immutable caching needs a new object identity when the content changes.
+
+## What I’d improve next
+
+**TODO:** Add my confirmed next improvement, such as a measured bottleneck or failure case, after checking real operational evidence. No compression ratio or latency result is invented here.

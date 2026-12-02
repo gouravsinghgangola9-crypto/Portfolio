@@ -1,0 +1,39 @@
+## The problem
+
+A reading needs context before it becomes useful: which device sent it, which organisation can see it, and whether it needs attention. The same reading must support both a live view and a historical chart.
+
+## My role
+
+I built the device simulator and backend telemetry path, including alert evaluation, authenticated live delivery, and data logging. Each device has its own MQTT v5 client, with configurable decay, incremental, and fluctuate value models.
+
+<FlowDiagram kind="telemetry" />
+
+## Key decisions and trade-offs
+
+### Separate presence from readings
+
+Online/offline status uses QoS 1, retained messages, and Last Will. Periodic telemetry uses QoS 0: lower delivery overhead, with the explicit trade-off that readings may be lost. Topics follow `<root>/devices/<MODEL>/<SERIAL>/{telemetry,status,command,config}`.
+
+### Spread connection startup
+
+Devices start in batches of 20, with 500 ms between batches. This spreads connection attempts rather than opening all clients at once. The trade-off is a deliberately slower initial ramp.
+
+### Evaluate locally, then distribute
+
+The simulator publishes to MQTT and separately calls the manager’s state-update callback. That callback evaluates operator/threshold rules and alarm bands, produces NORMAL / WARNING / CRITICAL / OFFLINE states, broadcasts updates, and persists historical readings. It is not evidence of a separate external-device MQTT ingestion service.
+
+### Guard the live channel
+
+Socket.IO authenticates its handshake with an access JWT, limits each socket to 100 events per 10 seconds, allows at most 20 sockets per user, and re-checks sessions every five minutes. Topic access is org-scoped, and org rooms are reserved. SSE provides another live-delivery channel.
+
+### Cool down repeated alerts
+
+The default five-minute cooldown reduces repeated triggers. Today that state lives in memory, so it resets on restart and is not coordinated across application instances.
+
+## What I’d improve next
+
+- Broker-side ACLs, so protocol-layer access also enforces isolation.
+- Redis-backed alert cooldowns, shared across instances.
+- k6 load tests to measure behavior under sustained API and live-stream traffic.
+
+These are proposed next steps, not features claimed as implemented.
